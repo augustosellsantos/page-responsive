@@ -53,6 +53,21 @@ h5 {
 h6 {
     font-size: 1rem;
 }
+.menu {
+    display: block;
+}
+.img {
+    background: none;
+}
+nav {
+    display: block;
+}
+nav ul {
+    list-style: none;
+}
+nav ul a {
+    text-decoration: none;
+}
 .main-bg {
     background-image: url(../img/main-bg.png);
     background-position: center center;
