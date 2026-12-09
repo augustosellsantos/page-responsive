@@ -53,11 +53,29 @@ h5 {
 h6 {
     font-size: 1rem;
 }
-.menu {
+.cabecalho {
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu-content {
     display: block;
 }
-.img {
-    background: none;
+.logo-link{
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+.logo-img {
+    height: 45px;
+    width: auto;
+    display: block;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.logo-link:hover .logo-img {
+    transform: scale(1.03);
+    opacity: 0.9;
 }
 nav {
     display: block;
