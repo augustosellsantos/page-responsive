@@ -10,6 +10,13 @@
     --font1: "Barlow", sans-serif;
     --font2: "Azeret Mono", monospace; /*para títulos*/
     --font3: "Ubuntu", sans-serif;
+
+    /*--font-size-h1: 3.5rem;
+    --font-size-h2: 3rem;
+    --font-size-h3: 2.5rem;
+    --font-size-h4: 2rem;
+    --font-size-h5: 1.7rem;
+    --font-size-h6: 1.5rem;*/
     
     --gap: 1.5rem;
 }
@@ -30,6 +37,7 @@ html {
 body {
     font-family: var(--font1);
     font-size: 1.2rem;
+    padding-top: 75px;
 }
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--font2);
@@ -48,19 +56,24 @@ h4 {
     font-size: 2rem;
 }
 h5 {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
 }
 h6 {
-    font-size: 1rem;
+    font-size: 1.5rem;
 }
 .cabecalho {
-    display: flex;
     position: fixed;
-    justify-content: space-between;
-    align-items: center;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: var(--cor5);
+    border-bottom: 1px solid var(--cor1);
 }
 .menu-content {
-    display: block;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 .logo-link{
     display: inline-flex;
@@ -77,14 +90,35 @@ h6 {
     transform: scale(1.03);
     opacity: 0.9;
 }
-nav {
-    display: block;
-}
 nav ul {
     list-style: none;
+    display: flex;
 }
-nav ul a {
+nav ul li a {
+    display: block;
+    padding: 1.5rem;
+    color: var(--cor3);
+    position: relative;    
     text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+nav ul li a:hover {
+    color: var(--white);
+}
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    width: 0;
+    height: 0.2rem;
+    background: var(--cor2);
+    transition: all 0.3s ease-in-out;
+}
+nav ul li a:hover::after {
+    color: var(--white);
+    width: 50%;
+    left: 25%;
 }
 .main-bg {
     background-image: url(../img/main-bg.png);
